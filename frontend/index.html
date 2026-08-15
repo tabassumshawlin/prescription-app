@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>frontend</title>
+  <!-- Load ResponsiveVoice from CDN -->
+  <script src="https://code.responsivevoice.org/responsivevoice.js?key=DEMO_KEY"></script>
+  <!-- Fallback: Check if loaded -->
+  <script>
+    window.addEventListener('load', function() {
+      if (typeof responsiveVoice === 'undefined') {
+        console.warn('ResponsiveVoice not loaded from CDN, trying alternative...');
+        var script = document.createElement('script');
+        script.src = 'https://cdnjs.cloudflare.com/ajax/libs/responsivevoice.js/1.5.2/responsivevoice.min.js';
+        document.head.appendChild(script);
+      }
+    });
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

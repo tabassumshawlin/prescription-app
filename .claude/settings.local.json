@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/c/Users/DELL/AppData/Local/Temp/claude/D--prescription-app/a17668b3-0d70-43ed-8966-9f8f576a6940/scratchpad\")",
+      "Bash(pdftotext -layout \"/c/Users/DELL/Downloads/Final_internship_report \\(2\\).pdf\" \"/c/Users/DELL/AppData/Local/Temp/claude/D--prescription-app/a17668b3-0d70-43ed-8966-9f8f576a6940/scratchpad/report.txt\")",
+      "Read(//c/Users/DELL/AppData/Local/Temp/claude/D--prescription-app/a17668b3-0d70-43ed-8966-9f8f576a6940/scratchpad/**)"
+    ]
+  }
+}

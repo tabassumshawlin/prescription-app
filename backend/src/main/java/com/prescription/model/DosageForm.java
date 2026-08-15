@@ -1,0 +1,15 @@
+package com.prescription.model;
+
+import jakarta.persistence.*;
+import lombok.Data;
+
+@Entity
+@Table(name = "dosage_forms")
+@Data
+public class DosageForm {
+    @Id
+    private String id;
+    private String name;
+    private String slug;
+    private Integer brandNamesCount;
+}
